@@ -58,10 +58,6 @@ function Help() {
                   <strong>Manage Collection:</strong> View and organize your
                   saved images in the &quot;Saved Images&quot; section.
                 </li>
-                {/* <li>
-                  <strong>Explore Zone Kort:</strong> Use Skraafoto to access
-                  Danish zoning maps and planning information.
-                </li> */}
               </ol>
             </section>
 
@@ -73,56 +69,8 @@ function Help() {
                  <li>☁️ Real-time weather information</li>
                 <li>👤 User account management and personalization</li> 
                 <li>📱 Responsive design for all devices</li>
-                 <li>
-                  🛰️ Skraafoto - Aerial photography with Zone Kort integration
-                </li>
-                <li>📋 Danish zoning data through Zone Kort system</li> 
               </ul>
             </section>  */}
-
-            {/* <section className="help-section">
-              <h2 className="help-subtitle">Featured Project: Skraafoto</h2>
-              <p className="help-description">
-                <strong>Skraafoto</strong> is my specialized aerial photography
-                application that provides access to Danish cadastral and zoning
-                data. This powerful tool allows users to explore aerial imagery
-                and retrieve detailed planning information through the Zone Kort
-                system.
-              </p>
-              <ul className="help-features">
-                <li>
-                  🛰️ High-resolution aerial photography from Danish authorities
-                </li>
-                <li>🗺️ Interactive map with zoom and pan functionality</li>
-                <li>
-                  📋 <strong>Zone Kort Integration:</strong> Access detailed
-                  zoning maps and planning data
-                </li>
-                <li>🏘️ Local development plans and building regulations</li>
-                <li>📍 Precise coordinate-based property information</li>
-                <li>📱 Mobile-optimized interface for professional use</li>
-              </ul>
-              <p className="help-description">
-                <strong>How to use Zone Kort:</strong> Select a prefered layer
-                and click on any of the high-lighted areas to instantly access
-                Zone Kort data, including zoning classifications, building
-                restrictions, and development plans for that specific area.
-                Essential for architects, developers, and planners.
-              </p>
-              <p className="help-description">
-                Visit{" "}
-                <a
-                  href="https://skraafoto.machinemal.eu"
-                  className="help-link"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  aria-label="Visit Skraafoto application"
-                >
-                  Skraafoto
-                </a>{" "}
-                to explore this Zone Kort integration.
-              </p>
-            </section> */}
 
             {/* <section className="help-section">
               <h2 className="help-subtitle">Need More Help?</h2>
