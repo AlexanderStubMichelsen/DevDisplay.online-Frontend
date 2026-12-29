@@ -14,7 +14,6 @@ const Footer = () => {
             </strong>{" "}
           </p>
           <p className="footer-text"> <br/>a corner of the internet<br/> </p>
-          <a href="https://skraafoto.machinemal.eu/" target="_blank" rel="noopener noreferrer" className="footer-link">skraafoto-plandata</a>
         </div>
 
         <div className="footer-section footer-navigation">
